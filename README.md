@@ -1,6 +1,6 @@
 # Hi, I'm Anitha
 
-Software engineer in backend, full-stack and data. Currently at Freddie Mac, previously at AWS (Amazon Braket).
+Software engineer with 6+ years in backend, full-stack and data. Currently at Freddie Mac, previously at AWS (Amazon Braket).
 
 **Skills:** Python, Java, SQL, AWS, PySpark, Flask, Docker
 
