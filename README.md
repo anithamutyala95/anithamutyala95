@@ -6,4 +6,6 @@ Software engineer with 6+ years in backend, full-stack and data. Currently at Fr
 
 **Building next:** an AI on-call assistant and an investment analytics pipeline
 
+**Website:** [anithamutyala95.github.io](https://anithamutyala95.github.io)
+
 **Connect:** [linkedin.com/in/anitha-mutyala](https://www.linkedin.com/in/anitha-mutyala)
